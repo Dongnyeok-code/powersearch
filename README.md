@@ -29,7 +29,7 @@ Gemini 2.5 Flash 모델과 RAG(검색 증강 생성) 파이프라인을 탑재�
 ## 🛠️ 기술 스택 (Tech Stack)
 
 - **Frontend / Framework**: Streamlit
-- **AI Models**: Google Gemini 2.5 Flash (`gemini-2.5-flash`), Text Embedding 004 (`text-embedding-004`)
+- **AI Models**: Google Gemini 3.1 Flash-lite (`gemini-3.1-flash-lite`), Text Embedding 004 (`text-embedding-004`)
 - **Language & Libraries**: Python 3.10+, Pandas, OpenPyXL, NumPy, Python-Dotenv
 - **Document Parser**: `kordoc` (Node.js CLI) for HWP/PDF/Word parsing
 
