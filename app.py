@@ -102,7 +102,7 @@ if not GEMINI_API_KEY:
 
 DEFAULT_TARGET_DIR = "./documents"
 EMBED_MODEL = "text-embedding-004"
-LLM_MODEL = "gemini-2.5-flash"
+LLM_MODEL = "gemini-3.1-flash-lite"
 
 client = genai.Client(api_key=GEMINI_API_KEY)
 
@@ -397,7 +397,7 @@ def generate_self_corrected_answer(query: str, top_files: list, chat_history: li
 # ==========================================
 def main():
     st.markdown('<div class="main-title">📚 교내 문서 & 미디어 AI 검색기 Pro</div>', unsafe_allow_html=True)
-    st.markdown('<div class="sub-title">Gemini 2.5 Flash 기반 Self-Correction RAG 파이프라인 탑재</div>', unsafe_allow_html=True)
+    st.markdown('<div class="sub-title">Gemini 3.1 Flash-lite 기반 Self-Correction RAG 파이프라인 탑재</div>', unsafe_allow_html=True)
 
     if "messages" not in st.session_state:
         st.session_state.messages = []
